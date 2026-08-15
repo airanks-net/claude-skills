@@ -1,0 +1,41 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets / tokens
+.env
+.env.*
+*.key
+*.pem
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Video/voiceover production output (generated per-run, never source)
+out/
+output/
+v-*/
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.srt
+*.ass
+manifest.json
+script.txt
+jeremy/
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
